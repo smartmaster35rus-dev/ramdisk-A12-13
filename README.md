@@ -22,19 +22,21 @@ When new ramdisks are uploaded (including future **iOS 27** builds), the
 workflow refreshes this page automatically.
 
 <!-- catalog:start -->
-<p align="center"><img alt="models" src="https://img.shields.io/badge/models-16-007AFF?style=for-the-badge"> <img alt="releases" src="https://img.shields.io/badge/release_groups-52-BF5AF2?style=for-the-badge"> <img alt="versions" src="https://img.shields.io/badge/ramdisk_versions-125-34C759?style=for-the-badge"> <img alt="updated" src="https://img.shields.io/badge/updated-2026.12.19-555555?style=flat-square"></p>
+<p align="center"><img alt="models" src="https://img.shields.io/badge/models-16-007AFF?style=for-the-badge"> <img alt="releases" src="https://img.shields.io/badge/release_groups-67-BF5AF2?style=for-the-badge"> <img alt="versions" src="https://img.shields.io/badge/ramdisk_versions-141-34C759?style=for-the-badge"> <img alt="updated" src="https://img.shields.io/badge/updated-2026.12.19-555555?style=flat-square"></p>
 
 > **Live catalog** — auto-refreshed from published GitHub Releases. Upload a new release → this table updates within minutes.
 
 ### 📱 iPhone
 
 <details open>
-<summary><b>📱 iPhone XS</b> <code>iPhone11,2</code> <img alt="A12" src="https://img.shields.io/badge/A12-007AFF?style=for-the-badge&logo=apple&logoColor=white"> <img alt="10 versions" src="https://img.shields.io/badge/versions-10-34C759?style=flat-square"></summary>
+<summary><b>📱 iPhone XS</b> <code>iPhone11,2</code> <img alt="A12" src="https://img.shields.io/badge/A12-007AFF?style=for-the-badge&logo=apple&logoColor=white"> <img alt="12 versions" src="https://img.shields.io/badge/versions-12-34C759?style=flat-square"></summary>
 
 
 | iOS line | Available builds | Download |
 |:--:|:--|:--:|
 | **iOS 18** | <img alt="18.7.10" title="iOS 18.7.10" src="https://img.shields.io/badge/18.7.10-007AFF?style=flat-square"> <img alt="18.7.9" title="iOS 18.7.9" src="https://img.shields.io/badge/18.7.9-007AFF?style=flat-square"> <img alt="18.6.1" title="iOS 18.6.1" src="https://img.shields.io/badge/18.6.1-007AFF?style=flat-square"> <img alt="18.5" title="iOS 18.5" src="https://img.shields.io/badge/18.5-007AFF?style=flat-square"> <img alt="18.3.1" title="iOS 18.3.1" src="https://img.shields.io/badge/18.3.1-007AFF?style=flat-square"> <img alt="18.3" title="iOS 18.3" src="https://img.shields.io/badge/18.3-007AFF?style=flat-square"> <img alt="18.0" title="iOS 18.0" src="https://img.shields.io/badge/18.0-007AFF?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone11.2-iOS18) |
+| **iOS 17** | <img alt="17.3.1" title="iOS 17.3.1" src="https://img.shields.io/badge/17.3.1-555555?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone11.2-iOS17) |
+| **iOS 15** | <img alt="15.3.1" title="iOS 15.3.1" src="https://img.shields.io/badge/15.3.1-555555?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone11.2-iOS15) |
 | **iOS 14** | <img alt="14.4" title="iOS 14.4" src="https://img.shields.io/badge/14.4-aeaeb2?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone11.2-iOS14) |
 | **iOS 13** | <img alt="13.5" title="iOS 13.5" src="https://img.shields.io/badge/13.5-8e8e93?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone11.2-iOS13) |
 | **iOS 12** | <img alt="12.1.2" title="iOS 12.1.2" src="https://img.shields.io/badge/12.1.2-6e6e73?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone11.2-iOS12) |
@@ -42,12 +44,13 @@ workflow refreshes this page automatically.
 </details>
 
 <details open>
-<summary><b>📱 iPhone XS Max</b> <code>iPhone11,4</code> <img alt="A12" src="https://img.shields.io/badge/A12-007AFF?style=for-the-badge&logo=apple&logoColor=white"> <img alt="10 versions" src="https://img.shields.io/badge/versions-10-34C759?style=flat-square"></summary>
+<summary><b>📱 iPhone XS Max</b> <code>iPhone11,4</code> <img alt="A12" src="https://img.shields.io/badge/A12-007AFF?style=for-the-badge&logo=apple&logoColor=white"> <img alt="11 versions" src="https://img.shields.io/badge/versions-11-34C759?style=flat-square"></summary>
 
 
 | iOS line | Available builds | Download |
 |:--:|:--|:--:|
 | **iOS 18** | <img alt="18.7.10" title="iOS 18.7.10" src="https://img.shields.io/badge/18.7.10-007AFF?style=flat-square"> <img alt="18.7.9" title="iOS 18.7.9" src="https://img.shields.io/badge/18.7.9-007AFF?style=flat-square"> <img alt="18.6.1" title="iOS 18.6.1" src="https://img.shields.io/badge/18.6.1-007AFF?style=flat-square"> <img alt="18.5" title="iOS 18.5" src="https://img.shields.io/badge/18.5-007AFF?style=flat-square"> <img alt="18.3.1" title="iOS 18.3.1" src="https://img.shields.io/badge/18.3.1-007AFF?style=flat-square"> <img alt="18.3" title="iOS 18.3" src="https://img.shields.io/badge/18.3-007AFF?style=flat-square"> <img alt="18.0" title="iOS 18.0" src="https://img.shields.io/badge/18.0-007AFF?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone11.4-iOS18) |
+| **iOS 15** | <img alt="15.3.1" title="iOS 15.3.1" src="https://img.shields.io/badge/15.3.1-555555?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone11.4-iOS15) |
 | **iOS 14** | <img alt="14.4" title="iOS 14.4" src="https://img.shields.io/badge/14.4-aeaeb2?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone11.4-iOS14) |
 | **iOS 13** | <img alt="13.5" title="iOS 13.5" src="https://img.shields.io/badge/13.5-8e8e93?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone11.4-iOS13) |
 | **iOS 12** | <img alt="12.1.2" title="iOS 12.1.2" src="https://img.shields.io/badge/12.1.2-6e6e73?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone11.4-iOS12) |
@@ -68,13 +71,14 @@ workflow refreshes this page automatically.
 </details>
 
 <details open>
-<summary><b>📱 iPhone XR</b> <code>iPhone11,8</code> <img alt="A12" src="https://img.shields.io/badge/A12-007AFF?style=for-the-badge&logo=apple&logoColor=white"> <img alt="11 versions" src="https://img.shields.io/badge/versions-11-34C759?style=flat-square"></summary>
+<summary><b>📱 iPhone XR</b> <code>iPhone11,8</code> <img alt="A12" src="https://img.shields.io/badge/A12-007AFF?style=for-the-badge&logo=apple&logoColor=white"> <img alt="13 versions" src="https://img.shields.io/badge/versions-13-34C759?style=flat-square"></summary>
 
 
 | iOS line | Available builds | Download |
 |:--:|:--|:--:|
 | **iOS 18** | <img alt="18.7.10" title="iOS 18.7.10" src="https://img.shields.io/badge/18.7.10-007AFF?style=flat-square"> <img alt="18.7.9" title="iOS 18.7.9" src="https://img.shields.io/badge/18.7.9-007AFF?style=flat-square"> <img alt="18.6.1" title="iOS 18.6.1" src="https://img.shields.io/badge/18.6.1-007AFF?style=flat-square"> <img alt="18.5" title="iOS 18.5" src="https://img.shields.io/badge/18.5-007AFF?style=flat-square"> <img alt="18.3.1" title="iOS 18.3.1" src="https://img.shields.io/badge/18.3.1-007AFF?style=flat-square"> <img alt="18.3" title="iOS 18.3" src="https://img.shields.io/badge/18.3-007AFF?style=flat-square"> <img alt="18.0" title="iOS 18.0" src="https://img.shields.io/badge/18.0-007AFF?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone11.8-iOS18) |
-| **iOS 15** | <img alt="15.0" title="iOS 15.0" src="https://img.shields.io/badge/15.0-555555?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone11.8-iOS15) |
+| **iOS 17** | <img alt="17.3.1" title="iOS 17.3.1" src="https://img.shields.io/badge/17.3.1-555555?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone11.8-iOS17) |
+| **iOS 15** | <img alt="15.3.1" title="iOS 15.3.1" src="https://img.shields.io/badge/15.3.1-555555?style=flat-square"> <img alt="15.0" title="iOS 15.0" src="https://img.shields.io/badge/15.0-555555?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone11.8-iOS15) |
 | **iOS 14** | <img alt="14.4" title="iOS 14.4" src="https://img.shields.io/badge/14.4-aeaeb2?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone11.8-iOS14) |
 | **iOS 13** | <img alt="13.5" title="iOS 13.5" src="https://img.shields.io/badge/13.5-8e8e93?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone11.8-iOS13) |
 | **iOS 12** | <img alt="12.1.2" title="iOS 12.1.2" src="https://img.shields.io/badge/12.1.2-6e6e73?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone11.8-iOS12) |
@@ -82,49 +86,60 @@ workflow refreshes this page automatically.
 </details>
 
 <details open>
-<summary><b>📱 iPhone 11</b> <code>iPhone12,1</code> <img alt="A13" src="https://img.shields.io/badge/A13-BF5AF2?style=for-the-badge&logo=apple&logoColor=white"> <img alt="10 versions" src="https://img.shields.io/badge/versions-10-34C759?style=flat-square"></summary>
+<summary><b>📱 iPhone 11</b> <code>iPhone12,1</code> <img alt="A13" src="https://img.shields.io/badge/A13-BF5AF2?style=for-the-badge&logo=apple&logoColor=white"> <img alt="13 versions" src="https://img.shields.io/badge/versions-13-34C759?style=flat-square"></summary>
 
 
 | iOS line | Available builds | Download |
 |:--:|:--|:--:|
 | **iOS 26** | <img alt="26.6" title="iOS 26.6" src="https://img.shields.io/badge/26.6-BF5AF2?style=flat-square"> <img alt="26.5" title="iOS 26.5" src="https://img.shields.io/badge/26.5-BF5AF2?style=flat-square"> <img alt="26.3" title="iOS 26.3" src="https://img.shields.io/badge/26.3-BF5AF2?style=flat-square"> <img alt="26.1" title="iOS 26.1" src="https://img.shields.io/badge/26.1-BF5AF2?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone12.1-iOS26) |
 | **iOS 18** | <img alt="18.6.1" title="iOS 18.6.1" src="https://img.shields.io/badge/18.6.1-007AFF?style=flat-square"> <img alt="18.5" title="iOS 18.5" src="https://img.shields.io/badge/18.5-007AFF?style=flat-square"> <img alt="18.3.1" title="iOS 18.3.1" src="https://img.shields.io/badge/18.3.1-007AFF?style=flat-square"> <img alt="18.3" title="iOS 18.3" src="https://img.shields.io/badge/18.3-007AFF?style=flat-square"> <img alt="18.0" title="iOS 18.0" src="https://img.shields.io/badge/18.0-007AFF?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone12.1-iOS18) |
+| **iOS 17** | <img alt="17.3.1" title="iOS 17.3.1" src="https://img.shields.io/badge/17.3.1-555555?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone12.1-iOS17) |
+| **iOS 15** | <img alt="15.3.1" title="iOS 15.3.1" src="https://img.shields.io/badge/15.3.1-555555?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone12.1-iOS15) |
+| **iOS 14** | <img alt="14.7" title="iOS 14.7" src="https://img.shields.io/badge/14.7-aeaeb2?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone12.1-iOS14) |
 | **iOS 13** | <img alt="13.5" title="iOS 13.5" src="https://img.shields.io/badge/13.5-8e8e93?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone12.1-iOS13) |
 
 </details>
 
 <details open>
-<summary><b>📱 iPhone 11 Pro</b> <code>iPhone12,3</code> <img alt="A13" src="https://img.shields.io/badge/A13-BF5AF2?style=for-the-badge&logo=apple&logoColor=white"> <img alt="9 versions" src="https://img.shields.io/badge/versions-9-34C759?style=flat-square"></summary>
+<summary><b>📱 iPhone 11 Pro</b> <code>iPhone12,3</code> <img alt="A13" src="https://img.shields.io/badge/A13-BF5AF2?style=for-the-badge&logo=apple&logoColor=white"> <img alt="11 versions" src="https://img.shields.io/badge/versions-11-34C759?style=flat-square"></summary>
 
 
 | iOS line | Available builds | Download |
 |:--:|:--|:--:|
 | **iOS 26** | <img alt="26.6" title="iOS 26.6" src="https://img.shields.io/badge/26.6-BF5AF2?style=flat-square"> <img alt="26.5" title="iOS 26.5" src="https://img.shields.io/badge/26.5-BF5AF2?style=flat-square"> <img alt="26.1" title="iOS 26.1" src="https://img.shields.io/badge/26.1-BF5AF2?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone12.3-iOS26) |
 | **iOS 18** | <img alt="18.6.1" title="iOS 18.6.1" src="https://img.shields.io/badge/18.6.1-007AFF?style=flat-square"> <img alt="18.5" title="iOS 18.5" src="https://img.shields.io/badge/18.5-007AFF?style=flat-square"> <img alt="18.3.1" title="iOS 18.3.1" src="https://img.shields.io/badge/18.3.1-007AFF?style=flat-square"> <img alt="18.3" title="iOS 18.3" src="https://img.shields.io/badge/18.3-007AFF?style=flat-square"> <img alt="18.0" title="iOS 18.0" src="https://img.shields.io/badge/18.0-007AFF?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone12.3-iOS18) |
+| **iOS 15** | <img alt="15.3.1" title="iOS 15.3.1" src="https://img.shields.io/badge/15.3.1-555555?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone12.3-iOS15) |
+| **iOS 14** | <img alt="14.7" title="iOS 14.7" src="https://img.shields.io/badge/14.7-aeaeb2?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone12.3-iOS14) |
 | **iOS 13** | <img alt="13.5" title="iOS 13.5" src="https://img.shields.io/badge/13.5-8e8e93?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone12.3-iOS13) |
 
 </details>
 
 <details open>
-<summary><b>📱 iPhone 11 Pro Max</b> <code>iPhone12,5</code> <img alt="A13" src="https://img.shields.io/badge/A13-BF5AF2?style=for-the-badge&logo=apple&logoColor=white"> <img alt="9 versions" src="https://img.shields.io/badge/versions-9-34C759?style=flat-square"></summary>
+<summary><b>📱 iPhone 11 Pro Max</b> <code>iPhone12,5</code> <img alt="A13" src="https://img.shields.io/badge/A13-BF5AF2?style=for-the-badge&logo=apple&logoColor=white"> <img alt="12 versions" src="https://img.shields.io/badge/versions-12-34C759?style=flat-square"></summary>
 
 
 | iOS line | Available builds | Download |
 |:--:|:--|:--:|
 | **iOS 26** | <img alt="26.6" title="iOS 26.6" src="https://img.shields.io/badge/26.6-BF5AF2?style=flat-square"> <img alt="26.5" title="iOS 26.5" src="https://img.shields.io/badge/26.5-BF5AF2?style=flat-square"> <img alt="26.1" title="iOS 26.1" src="https://img.shields.io/badge/26.1-BF5AF2?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone12.5-iOS26) |
 | **iOS 18** | <img alt="18.6.1" title="iOS 18.6.1" src="https://img.shields.io/badge/18.6.1-007AFF?style=flat-square"> <img alt="18.5" title="iOS 18.5" src="https://img.shields.io/badge/18.5-007AFF?style=flat-square"> <img alt="18.3.1" title="iOS 18.3.1" src="https://img.shields.io/badge/18.3.1-007AFF?style=flat-square"> <img alt="18.3" title="iOS 18.3" src="https://img.shields.io/badge/18.3-007AFF?style=flat-square"> <img alt="18.0" title="iOS 18.0" src="https://img.shields.io/badge/18.0-007AFF?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone12.5-iOS18) |
+| **iOS 17** | <img alt="17.3.1" title="iOS 17.3.1" src="https://img.shields.io/badge/17.3.1-555555?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone12.5-iOS17) |
+| **iOS 15** | <img alt="15.3.1" title="iOS 15.3.1" src="https://img.shields.io/badge/15.3.1-555555?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone12.5-iOS15) |
+| **iOS 14** | <img alt="14.7" title="iOS 14.7" src="https://img.shields.io/badge/14.7-aeaeb2?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone12.5-iOS14) |
 | **iOS 13** | <img alt="13.5" title="iOS 13.5" src="https://img.shields.io/badge/13.5-8e8e93?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone12.5-iOS13) |
 
 </details>
 
 <details open>
-<summary><b>📱 iPhone SE (2nd gen)</b> <code>iPhone12,8</code> <img alt="A13" src="https://img.shields.io/badge/A13-BF5AF2?style=for-the-badge&logo=apple&logoColor=white"> <img alt="8 versions" src="https://img.shields.io/badge/versions-8-34C759?style=flat-square"></summary>
+<summary><b>📱 iPhone SE (2nd gen)</b> <code>iPhone12,8</code> <img alt="A13" src="https://img.shields.io/badge/A13-BF5AF2?style=for-the-badge&logo=apple&logoColor=white"> <img alt="11 versions" src="https://img.shields.io/badge/versions-11-34C759?style=flat-square"></summary>
 
 
 | iOS line | Available builds | Download |
 |:--:|:--|:--:|
 | **iOS 26** | <img alt="26.6" title="iOS 26.6" src="https://img.shields.io/badge/26.6-BF5AF2?style=flat-square"> <img alt="26.5" title="iOS 26.5" src="https://img.shields.io/badge/26.5-BF5AF2?style=flat-square"> <img alt="26.1" title="iOS 26.1" src="https://img.shields.io/badge/26.1-BF5AF2?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone12.8-iOS26) |
 | **iOS 18** | <img alt="18.6.1" title="iOS 18.6.1" src="https://img.shields.io/badge/18.6.1-007AFF?style=flat-square"> <img alt="18.5" title="iOS 18.5" src="https://img.shields.io/badge/18.5-007AFF?style=flat-square"> <img alt="18.3.1" title="iOS 18.3.1" src="https://img.shields.io/badge/18.3.1-007AFF?style=flat-square"> <img alt="18.3" title="iOS 18.3" src="https://img.shields.io/badge/18.3-007AFF?style=flat-square"> <img alt="18.0" title="iOS 18.0" src="https://img.shields.io/badge/18.0-007AFF?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone12.8-iOS18) |
+| **iOS 17** | <img alt="17.3.1" title="iOS 17.3.1" src="https://img.shields.io/badge/17.3.1-555555?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone12.8-iOS17) |
+| **iOS 15** | <img alt="15.3.1" title="iOS 15.3.1" src="https://img.shields.io/badge/15.3.1-555555?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone12.8-iOS15) |
+| **iOS 14** | <img alt="14.7" title="iOS 14.7" src="https://img.shields.io/badge/14.7-aeaeb2?style=flat-square"> | [⬇ Release](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/releases/tag/iPhone12.8-iOS14) |
 
 </details>
 
@@ -227,7 +242,7 @@ workflow refreshes this page automatically.
 </details>
 
 
-<sub>Catalog generated 2026-12-19 21:12 UTC · [workflow](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/actions/workflows/update-catalog.yml)</sub>
+<sub>Catalog generated 2026-12-19 21:59 UTC · [workflow](https://github.com/smartmaster35rus-dev/ramdisk-A12-13/actions/workflows/update-catalog.yml)</sub>
 <!-- catalog:end -->
 ---
 
